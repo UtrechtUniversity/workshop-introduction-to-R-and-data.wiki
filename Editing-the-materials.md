@@ -1,9 +1,9 @@
 ## Prerequisites
 
 - Install R and Rstudio, see the [Introduction to R instructions](https://utrechtuniversity.github.io/workshop-introduction-to-R-and-data/installation-and-setup.html#installation) on how to do this.
-- Install Quarto. You can either run install.packages("quarto") in Rstudio, or [download and install Quarto from the Quarto website](https://quarto.org/docs/get-started/).
+- Install Quarto. You can either run `install.packages("quarto")` in Rstudio, or [download and install Quarto from the Quarto website](https://quarto.org/docs/get-started/).
 - Install and configure git and GitHub. See the [instructions for the Reproducible Code workshop](https://utrechtuniversity.github.io/workshop-computational-reproducibility/chapters/git-and-github.html) how to do this.
--Editing rights to this GitHub repository.
+- Editing rights to this GitHub repository.
 
 ## Editing the materials
 
