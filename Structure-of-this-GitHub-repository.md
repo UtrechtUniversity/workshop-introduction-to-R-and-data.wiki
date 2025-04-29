@@ -31,16 +31,3 @@ There are 2 github action workflows in the `.github/workflows` folder:
 - 1 that creates a zip file from the course materials folder that the course participants can then download (`zip-workshop-materials.yml`) whenever a change is made to a file in the `course-materials` folder
 
 Additionally to these GitHub actions: whenever the book is rendered as part of the `publish.yml` workflow, first the script `render-slides.R` in the folder `book/pre-rendering` is run. This script renders the slides in the folder `book/slides` to create html slides. After this is done, the book as a whole is rendered, so that the newest version of the slides is embedded in the book.
-
-## Editing the book
-
-If you want to edit the book:
-
-- Make sure you have editing rights to the GitHub repository
-- Clone the GitHub repository to your local PC
-- Create a new branch (in the command line: `git checkout -b new-branch-name`)
-- Make your edits. If you want to preview the changes, you can execute `quarto preview book`. In Rstudio, you can also click Render to see a preview.
-- Add and commit your edits (`git commit -m "describe your edits here")
-- Push your edits to the GitHub repository (`git push origin new-branch-name`)
-- Create a Pull Request in the GitHub repository to merge `new-branch-name` with the `main` branch. Describe which changes were made in the PR description!
-- If you have the rights to do so, merge the PR, or have a colleague review the PR and merge it
